@@ -25,6 +25,7 @@ export interface TutorialRun {
   description: string;
   trace: TraceBundle;
   executor: FlowChartExecutor<any, any>;
+  spec: unknown;
   runtimeSnapshot: unknown;
   narrativeEntries: ReturnType<FlowChartExecutor<any, any>['getNarrativeEntries']>;
   logs: string[];

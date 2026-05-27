@@ -32,6 +32,7 @@ export async function runTutorial(tutorial: TutorialDefinition): Promise<Tutoria
     description: tutorial.description,
     trace,
     executor,
+    spec: chart.buildTimeStructure,
     runtimeSnapshot: executor.getSnapshot(),
     narrativeEntries: executor.getNarrativeEntries(),
     logs,
