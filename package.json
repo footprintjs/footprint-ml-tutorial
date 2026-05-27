@@ -1,0 +1,30 @@
+{
+  "name": "footprint-ml-tutorials",
+  "version": "0.1.0",
+  "description": "Visual ML algorithm tutorials built with footprint.js — scrub through gradient descent, k-means iterations, and more in your browser via footprint-explainable-ui.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "tutorial": "node --experimental-strip-types --no-warnings=ExperimentalWarning scripts/runTutorial.ts"
+  },
+  "dependencies": {
+    "@xyflow/react": "^12.10.2",
+    "footprint-explainable-ui": "^0.20.0",
+    "footprintjs": "^6.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "typescript": "~5.4.5",
+    "vite": "^6.0.0"
+  }
+}
